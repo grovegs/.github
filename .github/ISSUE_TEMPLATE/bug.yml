@@ -1,0 +1,25 @@
+name: Bug
+description: Something does not work as it should
+type: Bug
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we repeat it?
+      description: The steps, or the shortest code that shows it.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: The project, .NET or the engine, and the system.
+      placeholder: 1.2.0, Unity 6000.3.26f1, iOS 26.1
+    validations:
+      required: true
