@@ -12,32 +12,32 @@ Our games are built from small C# packages that each do one thing. Most work on 
 
 ## Applications
 
-- [**Canopy**](https://github.com/grovegs/Canopy): make games with AI coding agents, with the running game on the left and your agent on the right. For desktop and phone.
+- [**Canopy**](https://github.com/grovegs/Canopy)<br />Make games with AI coding agents: the running game on the left, your agent on the right, on desktop and phone.
 
 ## Packages
 
-- [**Audio**](https://github.com/grovegs/Audio): music, playlists and sound effects
-- [**BehaviourTree**](https://github.com/grovegs/BehaviourTree): behaviour trees with a clear lifecycle and a visual debugger
-- [**Database**](https://github.com/grovegs/Database): a crash-safe local document database
-- [**DependencyInjection**](https://github.com/grovegs/DependencyInjection): containers checked at build time, with lifecycle phases
-- [**DeveloperTools**](https://github.com/grovegs/DeveloperTools): an in-game window for developer options
-- [**Globalization**](https://github.com/grovegs/Globalization): compact numbers, percentages and durations
-- [**Haptics**](https://github.com/grovegs/Haptics): haptic feedback on iOS and Android
-- [**Input**](https://github.com/grovegs/Input): pointer and keyboard events by priority
-- [**Logger**](https://github.com/grovegs/Logger): logging without allocations, with files and rotation
-- [**Mathematics**](https://github.com/grovegs/Mathematics): deterministic random numbers, big numbers and shuffle bags
-- [**Networking**](https://github.com/grovegs/Networking): an HTTP client with retries and typed requests
-- [**Notifications**](https://github.com/grovegs/Notifications): local notifications for mobile games
-- [**ObjectPool**](https://github.com/grovegs/ObjectPool): pools for objects, collections and GameObjects
-- [**Platform**](https://github.com/grovegs/Platform): application state, display and a reliable clock
-- [**Scheduling**](https://github.com/grovegs/Scheduling): timers and delayed callbacks
-- [**SecureStorage**](https://github.com/grovegs/SecureStorage): the iOS Keychain and the Android Keystore behind one API
-- [**Serialization**](https://github.com/grovegs/Serialization): JSON, MessagePack and CSV
-- [**StateMachine**](https://github.com/grovegs/StateMachine): state machines with shared states and guarded transitions
-- [**Steering**](https://github.com/grovegs/Steering): agents that choose a direction from what attracts them and what they avoid
-- [**Tween**](https://github.com/grovegs/Tween): tweens and sequences, with punch and shake
+- [**Audio**](https://github.com/grovegs/Audio)<br />Music and sound effects in C# for Unity and .NET, with playlists and fades.
+- [**BehaviourTree**](https://github.com/grovegs/BehaviourTree)<br />Behaviour trees for game AI in C#, for Unity, Godot and .NET, with a debugger and no allocations while ticking.
+- [**Database**](https://github.com/grovegs/Database)<br />Fast, crash-safe local document database in C# for games on Unity, Godot and .NET.
+- [**DependencyInjection**](https://github.com/grovegs/DependencyInjection)<br />Lightweight dependency injection in C# for Unity, Godot and .NET, with build-time validation and lifecycle phases.
+- [**DeveloperTools**](https://github.com/grovegs/DeveloperTools)<br />In-game developer tools in C# for Unity and .NET: options read from annotated fields and methods, shown in a UI Toolkit window.
+- [**Globalization**](https://github.com/grovegs/Globalization)<br />Compact numbers, percentages, durations and Roman numerals in C# for Unity and .NET, formatted without allocations.
+- [**Haptics**](https://github.com/grovegs/Haptics)<br />Haptic feedback and vibration in C# for Unity and .NET, with intensity, sharpness and duration on iOS and Android.
+- [**Input**](https://github.com/grovegs/Input)<br />Pointer and keyboard events by priority, in C# for Unity and .NET: the first handler that takes a press keeps it until release.
+- [**Logger**](https://github.com/grovegs/Logger)<br />Zero-allocation logging in C# for Unity, Godot and .NET, with log files, rotation and Native AOT support.
+- [**Mathematics**](https://github.com/grovegs/Mathematics)<br />Deterministic random numbers, big numbers for idle games and shuffle bags, in C# for Unity and .NET.
+- [**Networking**](https://github.com/grovegs/Networking)<br />HTTP client in C# for games on Unity and .NET, with retries, access tokens and typed requests and responses.
+- [**Notifications**](https://github.com/grovegs/Notifications)<br />Local notifications for mobile games in C#, for Unity and .NET: scheduling, permission, channels and the launch payload.
+- [**ObjectPool**](https://github.com/grovegs/ObjectPool)<br />Fast object pooling in C# for Unity, Godot and .NET, with pools for collections, GameObjects and components.
+- [**Platform**](https://github.com/grovegs/Platform)<br />Application state, display settings, build environment and a clock that resists device time changes, in C# for Unity and .NET.
+- [**Scheduling**](https://github.com/grovegs/Scheduling)<br />Zero-allocation timers and delayed callbacks in C# for Unity and .NET, with scaled, unscaled and realtime clocks.
+- [**SecureStorage**](https://github.com/grovegs/SecureStorage)<br />Key-value storage in C# for Unity and .NET, kept in the iOS Keychain and encrypted with the Android Keystore.
+- [**Serialization**](https://github.com/grovegs/Serialization)<br />Fast JSON, MessagePack and CSV serialization in C# for Unity, Godot and .NET, with conversion between the formats.
+- [**StateMachine**](https://github.com/grovegs/StateMachine)<br />Finite state machine (FSM) in C# for Unity and .NET, with shared states, guarded transitions and a context per agent.
+- [**Steering**](https://github.com/grovegs/Steering)<br />Context steering for game AI in C#, for Unity and .NET: agents choose a direction from what attracts them and what they avoid.
+- [**Tween**](https://github.com/grovegs/Tween)<br />Zero-allocation tweens and sequences in C# for Unity and .NET, with easing, loops, punch and shake.
 
 ## Automation
 
-- [**actions**](https://github.com/grovegs/actions): GitHub Actions to build, test, sign and publish Unity, Godot and .NET projects
-- [**workflows**](https://github.com/grovegs/workflows): reusable workflows that check and release a whole project with those actions
+- [**actions**](https://github.com/grovegs/actions)<br />GitHub Actions to build, test, sign and publish Unity, Godot and .NET projects.
+- [**workflows**](https://github.com/grovegs/workflows)<br />Reusable GitHub Actions workflows to check and release Unity, Godot and .NET projects.
