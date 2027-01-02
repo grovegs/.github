@@ -37,4 +37,7 @@ Our games are built from small C# packages that each do one thing. Most work on 
 - [**Steering**](https://github.com/grovegs/Steering): agents that choose a direction from what attracts them and what they avoid
 - [**Tween**](https://github.com/grovegs/Tween): tweens and sequences, with punch and shake
 
-We also share the [actions](https://github.com/grovegs/actions) and [workflows](https://github.com/grovegs/workflows) that build and publish our projects on GitHub, and the [template](https://github.com/grovegs/PackageTemplate) we start new packages from.
+## Automation
+
+- [**actions**](https://github.com/grovegs/actions): GitHub Actions to build, test, sign and publish Unity, Godot and .NET projects
+- [**workflows**](https://github.com/grovegs/workflows): reusable workflows that check and release a whole project with those actions
