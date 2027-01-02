@@ -8,13 +8,13 @@
 
 </div>
 
-Our games are built from small C# packages that each do one thing. They target .NET, Unity and Godot, but not every package supports all three yet, so the tables below show what works where. They are open source, so you can use them in your games as well.
+Our games are built from small C# packages that each do one thing. They target .NET, Unity and Godot, but not every package supports all three yet, so the Packages table shows what works where. They are open source, so you can use them in your games as well.
 
 ## Applications
 
-| Name                                            | What it does                                                                                                                  | .NET | Unity | Godot |
-| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | :--: | :---: | :---: |
-| [**Canopy**](https://github.com/grovegs/Canopy) | Make games with AI coding agents: say what you want, play the running game beside the chat, and decide. On desktop and phone. |      |   ✓   |   ✓   |
+| Name                                            | What it does                                                                                                                  |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| [**Canopy**](https://github.com/grovegs/Canopy) | Make games with AI coding agents: say what you want, play the running game beside the chat, and decide. On desktop and phone. |
 
 ## Packages
 
@@ -43,7 +43,7 @@ Our games are built from small C# packages that each do one thing. They target .
 
 ## Automation
 
-| Name                                                  | What it does                                                                                          | .NET | Unity | Godot |
-| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | :--: | :---: | :---: |
-| [**actions**](https://github.com/grovegs/actions)     | Build, test, sign and publish Unity, Godot and .NET projects with ready-made GitHub Actions.          |  ✓   |   ✓   |   ✓   |
-| [**workflows**](https://github.com/grovegs/workflows) | Check and release Unity, Godot and .NET projects with a few lines: reusable GitHub Actions workflows. |  ✓   |   ✓   |   ✓   |
+| Name                                                  | What it does                                                                                          |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [**actions**](https://github.com/grovegs/actions)     | Build, test, sign and publish Unity, Godot and .NET projects with ready-made GitHub Actions.          |
+| [**workflows**](https://github.com/grovegs/workflows) | Check and release Unity, Godot and .NET projects with a few lines: reusable GitHub Actions workflows. |
