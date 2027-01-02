@@ -10,9 +10,12 @@
 
 Our games are built from small C# packages that each do one thing. Most work on Unity and plain .NET, and some on Godot too. They are open source, so you can use them in your games as well.
 
-## Open source
+## Applications
 
 - [**Canopy**](https://github.com/grovegs/Canopy): make games with AI coding agents, with the running game on the left and your agent on the right. For desktop and phone.
+
+## Packages
+
 - [**Audio**](https://github.com/grovegs/Audio): music, playlists and sound effects
 - [**BehaviourTree**](https://github.com/grovegs/BehaviourTree): behaviour trees with a clear lifecycle and a visual debugger
 - [**Database**](https://github.com/grovegs/Database): a crash-safe local document database
@@ -33,5 +36,5 @@ Our games are built from small C# packages that each do one thing. Most work on 
 - [**StateMachine**](https://github.com/grovegs/StateMachine): state machines with shared states and guarded transitions
 - [**Steering**](https://github.com/grovegs/Steering): agents that choose a direction from what attracts them and what they avoid
 - [**Tween**](https://github.com/grovegs/Tween): tweens and sequences, with punch and shake
-- [**actions**](https://github.com/grovegs/actions) and [**workflows**](https://github.com/grovegs/workflows): build, test and publish Unity, Godot and .NET projects on GitHub
-- [**PackageTemplate**](https://github.com/grovegs/PackageTemplate): start a C# package for NuGet, Unity and Godot
+
+We also share the [actions](https://github.com/grovegs/actions) and [workflows](https://github.com/grovegs/workflows) that build and publish our projects on GitHub, and the [template](https://github.com/grovegs/PackageTemplate) we start new packages from.
