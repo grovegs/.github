@@ -8,15 +8,17 @@
 
 </div>
 
-Our games are built from small C# packages that each do one thing. They target .NET, Unity and Godot, but not every package supports all three yet, so the table below shows what works where. They are open source, so you can use them in your games as well.
+Our games are built from small C# packages that each do one thing. They target .NET, Unity and Godot, but not every package supports all three yet, so the tables below show what works where. They are open source, so you can use them in your games as well.
 
 ## Applications
 
-- [**Canopy**](https://github.com/grovegs/Canopy)<br />Make games with AI coding agents: say what you want, play the running game beside the chat, and decide. On desktop and phone.
+| Name                                            | What it does                                                                                                                  | .NET | Unity | Godot |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | :--: | :---: | :---: |
+| [**Canopy**](https://github.com/grovegs/Canopy) | Make games with AI coding agents: say what you want, play the running game beside the chat, and decide. On desktop and phone. |      |   ✓   |   ✓   |
 
 ## Packages
 
-| Package                                                                   | What it does                                                                                                          | .NET | Unity | Godot |
+| Name                                                                      | What it does                                                                                                          | .NET | Unity | Godot |
 | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | :--: | :---: | :---: |
 | [**Audio**](https://github.com/grovegs/Audio)                             | Play music and sound effects with one call, with playlists, fades and separate volumes.                               |      |   ✓   |       |
 | [**BehaviourTree**](https://github.com/grovegs/BehaviourTree)             | Game AI as readable behaviour trees, with a live debugger and no allocations per tick.                                |  ✓   |   ✓   |   ✓   |
@@ -41,5 +43,7 @@ Our games are built from small C# packages that each do one thing. They target .
 
 ## Automation
 
-- [**actions**](https://github.com/grovegs/actions)<br />Build, test, sign and publish Unity, Godot and .NET projects with ready-made GitHub Actions.
-- [**workflows**](https://github.com/grovegs/workflows)<br />Check and release Unity, Godot and .NET projects with a few lines: reusable GitHub Actions workflows.
+| Name                                                  | What it does                                                                                          | .NET | Unity | Godot |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | :--: | :---: | :---: |
+| [**actions**](https://github.com/grovegs/actions)     | Build, test, sign and publish Unity, Godot and .NET projects with ready-made GitHub Actions.          |  ✓   |   ✓   |   ✓   |
+| [**workflows**](https://github.com/grovegs/workflows) | Check and release Unity, Godot and .NET projects with a few lines: reusable GitHub Actions workflows. |  ✓   |   ✓   |   ✓   |
