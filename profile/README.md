@@ -2,42 +2,51 @@
 
 <a href="https://grove.gs"><img src="https://raw.githubusercontent.com/grovegs/.github/main/images/grove-games.svg" width="160" alt="Grove Games" /></a>
 
-We make games, and the open source tools we make them with.
+**We are a game studio, and we share the tools we build our games with.**
+
+[Website](https://grove.gs) · [Contribute](https://github.com/grovegs/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/grovegs/.github/blob/main/SECURITY.md)
 
 </div>
 
-## Canopy
+Our games are built from small C# packages that each do one thing. Most work on Unity and plain .NET, and some on Godot too. They are open source, so you can use them in your games as well.
 
-**Say what you want, play it, decide.** Canopy is a desktop app for making games with AI coding agents. Your game runs on the left, your agent works on the right, and the engine stays out of sight.
+## Apps
 
-<a href="https://github.com/grovegs/Canopy"><img src="https://raw.githubusercontent.com/grovegs/Canopy/HEAD/docs/images/desktop.png" alt="Canopy on a Mac: a running game on the left, and on the right the chat with the agent that is changing it" /></a>
+- [**Canopy**](https://github.com/grovegs/Canopy): make games with AI coding agents, with the running game on the left and your agent on the right. For desktop and phone.
 
-- **Your engine:** Unity 6, Godot 4.6 and later, and HTML games.
-- **Your agent:** Claude Code, Codex, Antigravity or Grok Build, with your own account.
-- **Many jobs at once:** each tab has its own agent, running game and git branch.
-- **Your phone too:** open the same tabs on a phone or tablet, and play from there.
+## Game AI
 
-**[Download for macOS, Windows or Linux](https://github.com/grovegs/Canopy/releases/latest)** · [Installation guide](https://github.com/grovegs/Canopy/blob/HEAD/docs/install.md) · [App Store](https://apps.apple.com/app/id6853216088) · [Google Play](https://play.google.com/store/apps/details?id=com.grovegames.canopy) · [Source](https://github.com/grovegs/Canopy)
+- [**BehaviourTree**](https://github.com/grovegs/BehaviourTree): behaviour trees with a clear lifecycle and a visual debugger
+- [**StateMachine**](https://github.com/grovegs/StateMachine): state machines with shared states and guarded transitions
+- [**Steering**](https://github.com/grovegs/Steering): agents that choose a direction from what attracts them and what they avoid
 
-Canopy is young, free and MIT licensed. If you like the idea, a star helps others find it.
+## Foundations
 
-## Libraries
+- [**DependencyInjection**](https://github.com/grovegs/DependencyInjection): containers checked at build time, with lifecycle phases
+- [**ObjectPool**](https://github.com/grovegs/ObjectPool): pools for objects, collections and GameObjects
+- [**Scheduling**](https://github.com/grovegs/Scheduling): timers and delayed callbacks
+- [**Logger**](https://github.com/grovegs/Logger): logging without allocations, with files and rotation
+- [**Mathematics**](https://github.com/grovegs/Mathematics): deterministic random numbers, big numbers and shuffle bags
+- [**Globalization**](https://github.com/grovegs/Globalization): compact numbers, percentages and durations
 
-C# packages for games on Unity and .NET. Those marked with \* have a Godot addon or support too.
+## Data
 
-| For          | Packages                                                                                                                                                                                                                              |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Architecture | [DependencyInjection](https://github.com/grovegs/DependencyInjection) \*, [ObjectPool](https://github.com/grovegs/ObjectPool) \*, [Scheduling](https://github.com/grovegs/Scheduling), [Logger](https://github.com/grovegs/Logger) \* |
-| Game AI      | [BehaviourTree](https://github.com/grovegs/BehaviourTree) \*, [StateMachine](https://github.com/grovegs/StateMachine), [Steering](https://github.com/grovegs/Steering)                                                                |
-| Data         | [Database](https://github.com/grovegs/Database) \*, [Serialization](https://github.com/grovegs/Serialization) \*, [SecureStorage](https://github.com/grovegs/SecureStorage), [Networking](https://github.com/grovegs/Networking)      |
-| Feel         | [Tween](https://github.com/grovegs/Tween), [Audio](https://github.com/grovegs/Audio), [Haptics](https://github.com/grovegs/Haptics), [Input](https://github.com/grovegs/Input)                                                        |
-| Device       | [Platform](https://github.com/grovegs/Platform), [Notifications](https://github.com/grovegs/Notifications), [DeveloperTools](https://github.com/grovegs/DeveloperTools)                                                               |
-| Numbers      | [Mathematics](https://github.com/grovegs/Mathematics), [Globalization](https://github.com/grovegs/Globalization)                                                                                                                      |
+- [**Database**](https://github.com/grovegs/Database): a crash-safe local document database
+- [**Serialization**](https://github.com/grovegs/Serialization): JSON, MessagePack and CSV
+- [**SecureStorage**](https://github.com/grovegs/SecureStorage): the iOS Keychain and the Android Keystore behind one API
+- [**Networking**](https://github.com/grovegs/Networking): an HTTP client with retries and typed requests
+
+## Feel and device
+
+- [**Tween**](https://github.com/grovegs/Tween): tweens and sequences, with punch and shake
+- [**Audio**](https://github.com/grovegs/Audio): music, playlists and sound effects
+- [**Haptics**](https://github.com/grovegs/Haptics): haptic feedback on iOS and Android
+- [**Input**](https://github.com/grovegs/Input): pointer and keyboard events by priority
+- [**Notifications**](https://github.com/grovegs/Notifications): local notifications for mobile games
+- [**Platform**](https://github.com/grovegs/Platform): application state, display and a reliable clock
+- [**DeveloperTools**](https://github.com/grovegs/DeveloperTools): an in-game window for developer options
 
 ## Build and release
 
-[Actions](https://github.com/grovegs/actions) and [workflows](https://github.com/grovegs/workflows) build, test and publish Unity, Godot and .NET projects on GitHub. [PackageTemplate](https://github.com/grovegs/PackageTemplate) starts a new package.
-
-## Contributing
-
-Bug reports, ideas and pull requests are welcome. Start with the [contribution guide](https://github.com/grovegs/.github/blob/main/CONTRIBUTING.md).
+- [**actions**](https://github.com/grovegs/actions) and [**workflows**](https://github.com/grovegs/workflows): build, test and publish Unity, Godot and .NET projects on GitHub
+- [**PackageTemplate**](https://github.com/grovegs/PackageTemplate): start a C# package for NuGet, Unity and Godot
